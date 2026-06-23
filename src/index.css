@@ -1,0 +1,39 @@
+@import "tailwindcss";
+body {
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  background: #fff;
+  color: #000;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: auto;
+}
+/* ── Order Now button — works on desktop (hover) and mobile (active/tap) ── */
+.noor-order-btn {
+  padding: 14px 56px;
+  background: transparent;
+  color: #111;
+  border: 1px solid #111;
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  font-weight: 300;
+  cursor: pointer;
+  box-shadow: none;
+  transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 56px;
+}
+.noor-order-btn:hover,
+.noor-order-btn:active {
+  background: #111;
+  color: #A189F9;
+  box-shadow:
+    0 0 40px 16px rgba(161, 137, 249, 0.50),
+    0 0 65px 28px rgba(161, 137, 249, 0.20);
+}
